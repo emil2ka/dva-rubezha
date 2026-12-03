@@ -174,7 +174,7 @@ body.clean #panel, body.clean #nav, body.clean #top, body.clean #labels, body.cl
 
 /* ---------- узкий и низкий экран ---------- */
 @media (max-height: 760px) and (min-aspect-ratio: 1/1) {
-  #panel { bottom: 82px; max-height: calc(100% - 150px); }
+  #panel { bottom: 70px; max-height: calc(100% - 138px); padding-bottom: 12px; }
   #panel h2 { font-size: clamp(30px, 6.6vh, 48px); }
   #p-text { font-size: 14px; line-height: 1.48; }
   #p-stat { margin-top: 10px; }
